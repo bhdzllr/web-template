@@ -30,13 +30,15 @@
 	--color-background: #ffffff;
 	--color-shadow: rgba(50, 50, 50, 0.5);
 
-	--color-primary: #006fe6;
-	--color-primary-lighter: #0078fa;
-	--color-primary-darker: #0066d2;
+	--color-primary: #005BBD;
+	--color-primary-lighter: color-mix(in srgb, var(--color-primary), white 15%);
+	--color-primary-darker: color-mix(in srgb, var(--color-primary), black 20%);
+	--color-primary-contrast: #ffffff;
 
-	--color-secondary: #507599;
-	--color-secondary-lighter: #577fa6;
-	--color-secondary-darker: #496b8c;
+	--color-secondary: #435B7F;
+	--color-secondary-lighter: color-mix(in srgb, var(--color-secondary), white 15%);
+	--color-secondary-darker: color-mix(in srgb, var(--color-secondary), black 20%);
+	--color-secondary-contrast: #ffffff;
 
 	--color-info: #0c4a6e;
 	--color-info-background: #bae6fd;
